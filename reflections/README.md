@@ -1,0 +1,1 @@
+Each member must submit a separate 200–300-word reflection. Use the template, replace all bracketed sections with truthful personal details, and do not submit the same reflection for every member.
